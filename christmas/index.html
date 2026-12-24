@@ -144,7 +144,7 @@ article p:nth-child(2){font-weight:bold;color:#007d54}
 <canvas aria-hidden="true"></canvas>
 <audio preload="auto" src="bell.mp3" id="bell"></audio>
 <!-- J. Pierpont, "Jingle, Bells" (chorus), College Songs, ed. H. R. Waite, 1887, p.70. Public domain score. https://archive.org/details/collegesongscoll00wait/page/70/mode/1up -->
-<audio preload="auto" src="jingle-bells.mp3" id="music"></audio>
+<audio preload="auto" src="jingle-bells-soft.mp3" id="music"></audio>
 <button type="button" id="volume" aria-label="消音" aria-pressed="false">
 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z" fill="currentColor"/><path class="on" d="M16 8q4 4 0 8 M19 5q7 7 0 14"/><path class="off" d="M16 9l6 6m0-6-6 6"/></svg>
 </button>
@@ -171,7 +171,6 @@ function moveTo(next){
  screens.forEach((e,i)=>e.inert=i!==next)
  start=performance.now()
  if(next===1){
-   music.playbackRate=1.14
    music.volume=.9
    music.play().catch(()=>{})
  }
