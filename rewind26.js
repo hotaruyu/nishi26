@@ -94,7 +94,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
  */
 (() => {
 'use strict';
-const start=Date.parse('2027-01-02T18:00:00+09:00');
+const start=Date.parse('2027-01-02T17:30:00+09:00');
 const end=Date.parse('2027-01-04T00:00:00+09:00');
 const open=document.getElementById('rewind-open');
 const dialog=document.getElementById('rewind-dialog');
